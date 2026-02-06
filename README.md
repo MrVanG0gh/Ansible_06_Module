@@ -33,7 +33,7 @@
 
 **Шаг 5.** Напишите single task playbook и используйте module в нём.
 
-![Screen01.png]()
+![Screen01.png](https://github.com/MrVanG0gh/Ansible_06_Module/blob/main/Screens/Screen01.png)
 
 **Шаг 6.** Проверьте через playbook на идемпотентность.
 
@@ -47,7 +47,7 @@
 
 + Инициализация collection:   `ansible-galaxy collection init my_own_namespace.yandex_cloud_elk`
  
-![Screen02.png]()
+![Screen02.png](https://github.com/MrVanG0gh/Ansible_06_Module/blob/main/Screens/Screen02.png)
 
 **Шаг 9.** В эту collection перенесите свой module в соответствующую директорию.
 
@@ -55,7 +55,7 @@
 
 **Шаг 11.** Создайте playbook для использования этой role.
 
-![Screen03.png]()
+![Screen03.png](https://github.com/MrVanG0gh/Ansible_06_Module/blob/main/Screens/Screen03.png)
 
 **Шаг 12.** Заполните всю документацию по collection, выложите в свой репозиторий, поставьте тег `1.0.0` на этот коммит.
 
@@ -63,13 +63,13 @@
 
 **Шаг 13.** Создайте .tar.gz этой collection: `ansible-galaxy collection build` в корневой директории collection.
 
-![Screen04.png]()
+![Screen04.png](https://github.com/MrVanG0gh/Ansible_06_Module/blob/main/Screens/Screen04.png)
 
 **Шаг 14.** Создайте ещё одну директорию любого наименования, перенесите туда single task playbook и архив c collection.
 
 **Шаг 15.** Установите collection из локального архива: `ansible-galaxy collection install <archivename>.tar.gz`.
 
-![Screen04.png]()
+![Screen04.png](https://github.com/MrVanG0gh/Ansible_06_Module/blob/main/Screens/Screen04.png)
 
 **Шаг 16.** Запустите playbook, убедитесь, что он работает.
 
